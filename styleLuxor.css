@@ -1,1 +1,74 @@
+	{
+		padding: 10px;
+	}
+	
+	
+	.pretty p {
+		padding: 15px 15px 15px 25px;
+		text-indent: 5%;
+	}
+	
+	.pretty h1 {
+		background-color: #9E401E;
+		color: #FAF4EB;
+		text-align: center;
+	}
+	
+	.pretty h2 {
+		background-color: #C85A32;
+		color: #FAF4EB;
+		padding-left: 20px;
+	}
+	
+	.surface {
+		background-color: #EBD9C3;
+	}
+	
+	img {
+		display: block;
+		margin: auto;
+		max-width: 100%;
+		height: auto;
+		border-radius: 15%;
+		padding: 10px;
+	}
+	
+	figcaption {
+		margin-top: 8px;
+		color: #7D6B61;
+		font-size: 0.8rem;
+		font-style: italic;
+		text-align: center;
+	}
+	
+	p.pull {
+		text-align: center;
+		width: 80%;
+		color: #6B7A5E;
+		margin: 10px auto;
+		font-weight: bold;
+	}
+	
+	.pretty strong {
+		font-weight: bold;
+	}
+	
+	.landmarks {
+		list-style-image: url('images/pyramid.png');
+		padding: 05%
+	}
+	
+	hr {
+		background-color: #6B7A5E;
+		height: 5px;
+	}
+	
+	h4 {
+		font-style: italic;
+	}
+	
+	iframe {
+		display: block;
+		margin: 10px auto;
+	}
 
