@@ -85,6 +85,10 @@ article {
 	float: right;
 }
 
+.float-left {
+	float: left;
+}
+
 	figcaption {
 		padding: 8px
 		color: #7D6B61;
