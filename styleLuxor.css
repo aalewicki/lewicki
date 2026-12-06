@@ -6,7 +6,6 @@ body {
 
 header {
 	width: 100%;
-    min-height: 180px;
     padding: 1rem 2vw;
     background-image: url("images/navBannerVisitLuxor.png");
     background-size: cover;
