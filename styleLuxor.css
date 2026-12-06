@@ -90,7 +90,7 @@ article {
 }
 
 	figcaption {
-		padding: 8px
+		padding: 8px;
 		color: #7D6B61;
 		font-size: 0.8rem;
 		font-style: italic;
@@ -98,7 +98,10 @@ article {
 	}
 
 .hotels {
-	max-width: 80%
+	max-width: 80%;
+}
+.nile { 
+	max-width: 40%;
 }
 	
 	p.pull {
