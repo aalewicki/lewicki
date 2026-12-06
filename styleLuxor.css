@@ -42,7 +42,7 @@ body {
     text-decoration: underline;
 }
 
-	
+/* The body and text style start here */		
 	.pretty p {
 		padding: 15px 15px 15px 25px;
 		text-indent: 5%;
@@ -55,7 +55,7 @@ body {
 	}
 
 
-/* The body and text style start here */	
+
 
 	.pretty h2 {
 		background-color: #C85A32;
