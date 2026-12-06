@@ -4,14 +4,6 @@ body {
 
 /* Nav bar */
 
-header {
-	width: 100%;
-    padding: 1rem 2vw;
-    background-image: url("images/navBannerVisitLuxor.png");
-    background-size: cover;
-    background-position: center;
-}
-
 .luxor-nav {
     position: fixed;
     top: 0;
@@ -19,6 +11,9 @@ header {
     width: 90%;
     z-index: 1000;
     padding: 15px 25px;
+	background-image: url("images/navBannerVisitLuxor.png");
+    background-size: cover;
+    background-position: center;
 	
 }
 
