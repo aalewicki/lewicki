@@ -54,9 +54,6 @@ body {
 		text-align: center;
 	}
 
-
-
-
 	.pretty h2 {
 		background-color: #C85A32;
 		color: #FAF4EB;
@@ -75,7 +72,10 @@ body {
 		border-radius: 15%;
 		padding: 10px;
 	}
-	
+
+.float-right {
+	float: right;
+}
 	figcaption {
 		margin-top: 8px;
 		color: #7D6B61;
