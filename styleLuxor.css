@@ -43,6 +43,14 @@ body {
 }
 
 /* The body and text style start here */		
+	h4 {
+		font-style: italic;
+	}
+
+	.surface {
+		background-color: #EBD9C3;
+	}
+
 	.pretty p {
 		padding: 15px 15px 15px 25px;
 		text-indent: 5%;
@@ -60,10 +68,6 @@ body {
 		padding-left: 20px;
 	}
 	
-	.surface {
-		background-color: #EBD9C3;
-	}
-
 article {
     display: flow-root;
 }
@@ -80,6 +84,7 @@ article {
 .float-right {
 	float: right;
 }
+
 	figcaption {
 		padding: 8px
 		color: #7D6B61;
@@ -87,6 +92,10 @@ article {
 		font-style: italic;
 		text-align: center;
 	}
+
+.hotels {
+	max-width: 80%
+}
 	
 	p.pull {
 		text-align: center;
@@ -110,10 +119,7 @@ article {
 		height: 5px;
 	}
 	
-	h4 {
-		font-style: italic;
-	}
-	
+
 	iframe {
 		display: block;
 		margin: 10px auto;
