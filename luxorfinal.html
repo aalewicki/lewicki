@@ -94,8 +94,66 @@
 	
 </div>
 	<div class="form">
-		<h2 class="pretty">Plan Your Visit</h2>
+		<h2 class="pretty">Plan Your Visit to Luxor</h2>
 		<p>Enter your travel dates, interests, group size, and preferred activities to receive a suggested Luxor itinerary.</p>
+		<form action="#" method="get">
+       <label for="start-date">Arrival date:</label>
+    <input type="date" id="start-date" name="start-date" required>
+
+    <label for="end-date">Departure date:</label>
+    <input type="date" id="end-date" name="end-date" required>
+
+    <label for="group-size">Group size:</label>
+    <input type="number"
+           id="group-size"
+           name="group-size"
+           min="1"
+           max="20"
+           placeholder="Number of travelers"
+           required>
+
+    <fieldset>
+        <legend>What are you interested in?</legend>
+
+        <label>
+            <input type="checkbox" name="interest" value="history">
+            History
+        </label>
+
+        <label>
+            <input type="checkbox" name="interest" value="culture">
+            Culture
+        </label>
+
+        <label>
+            <input type="checkbox" name="interest" value="dining">
+            Dining
+        </label>
+
+        <label>
+            <input type="checkbox" name="interest" value="nature">
+            Nature
+        </label>
+    </fieldset>
+
+    <fieldset>
+        <legend>Which activity would you prefer?</legend>
+
+        <label for="activity">Choose an activity:</label>
+
+        <select id="activity" name="activity">
+            <option value="">Select one</option>
+            <option value="temples">Visit temples</option>
+            <option value="tombs">Explore tombs</option>
+            <option value="nile-cruise">Take a Nile cruise</option>
+            <option value="hot-air-balloon">Ride in a hot-air balloon</option>
+            <option value="markets">Visit local markets</option>
+        </select>
+    </fieldset>
+
+    <button type="submit">Send Me My Itinerary</button>
+
+</form>
 	</div>
 		
 	<footer>
