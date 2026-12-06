@@ -9,10 +9,6 @@ body {
     left: 0;
     width: 100%;
     z-index: 1000;
-
-    display: flex;
-   
-
     padding: 15px 25px;
 	background-color: #6B7A5E; 
     background-image: url("images/navBannerVisitLuxor.png");
