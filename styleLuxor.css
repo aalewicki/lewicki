@@ -122,8 +122,9 @@ article {
 
 .form{
 	display: flex;
+	flex-flow: column;
 	justify-content: center;
-	width: 1300px;
+	width: 80%;
 	max-width: 80vw
 	
 }
