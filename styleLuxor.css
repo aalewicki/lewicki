@@ -11,12 +11,15 @@ body {
     width: 100%;
     z-index: 1000;
     padding: 15px 25px;
-	background-image: url("images/navBannerVisitLuxor.png");
-    background-size: contain;
-    background-position: center;
-	background-repeat: no-repeat;
+	background-color: #6B7A5E;
 	}
 
+.nav-title {
+	color: white;
+    text-decoration: none;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 1.5rem;
+}
 .nav-links {
     display: flex;
     justify-content: flex-end;
