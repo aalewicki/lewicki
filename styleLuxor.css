@@ -6,6 +6,7 @@ body {
 
 header {
 	box-sizing: border-box;
+	min-height: 100px;
 }
 
 .luxor-nav {
