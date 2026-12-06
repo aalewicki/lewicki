@@ -148,10 +148,6 @@ footer {
     gap: .75rem;
 }
 
-.footer-top span > a {
-    font-size: 1.1rem;
-}
-
 .footer-bottom {
     display: flex;
     justify-content: center;
