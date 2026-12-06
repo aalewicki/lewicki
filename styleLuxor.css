@@ -5,8 +5,12 @@ body {
 /* Nav bar */
 
 header {
-	box-sizing: border-box;
-	min-height: 100px;
+	width: 100%;
+    min-height: 180px;
+    padding: 1rem 2vw;
+    background-image: url("./Visit Luxor at sunset.png");
+    background-size: cover;
+    background-position: center;
 }
 
 .luxor-nav {
@@ -16,10 +20,7 @@ header {
     width: 100%;
     z-index: 1000;
     padding: 15px 25px;
-	background-color: #6B7A5E; 
-    background-image: url("images/navBannerVisitLuxor.png");
-    background-size: cover;
-    background-position: center;
+	
 }
 
 .nav-links {
