@@ -107,3 +107,51 @@ body {
 		margin: 10px auto;
 	}
 
+/*FOOTER*/
+footer {
+    background-color: #6B7A5E;
+    color: #FAF4EB;
+    padding: 2rem 5vw 1rem;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    text-align: center;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    font-size: 1.35rem;
+    font-weight: 600;
+}
+
+.footer-top a,
+.footer-bottom a {
+    color: #FAF4EB;
+    text-decoration: none;
+}
+
+.footer-top a:hover,
+.footer-bottom a:hover {
+    text-decoration: underline;
+}
+
+.footer-top span {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+}
+
+.footer-top span > a {
+    font-size: 1.1rem;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1.25rem;
+    font-family: Georgia, serif;
+    font-size: .8rem;
+}
