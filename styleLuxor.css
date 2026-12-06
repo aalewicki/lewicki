@@ -16,8 +16,7 @@ body {
 
     padding: 15px 25px;
 
-    /* Replace this dummy file path with your actual image path */
-    background-image: url("images/your-navigation-image.jpg");
+    background-image: url("images/navBannerVisitLuxor.png");
     background-size: cover;
     background-position: center;
 }
