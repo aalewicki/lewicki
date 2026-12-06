@@ -14,6 +14,7 @@ body {
 	background-image: url("images/navBannerVisitLuxor.png");
     background-size: contain;
     background-position: center;
+	background-repeat: no-repeat;
 	}
 
 .nav-links {
