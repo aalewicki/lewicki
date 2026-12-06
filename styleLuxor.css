@@ -8,14 +8,13 @@ body {
     position: fixed;
     top: 0;
     left: 0;
-    width: 90%;
+    width: 100%;
     z-index: 1000;
     padding: 15px 25px;
 	background-image: url("images/navBannerVisitLuxor.png");
-    background-size: cover;
+    background-size: contain;
     background-position: center;
-	
-}
+	}
 
 .nav-links {
     display: flex;
