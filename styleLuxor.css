@@ -121,6 +121,7 @@ article {
 	}
 
 .form{
+	display: flex;
 	justify-content: center;
 	width: 1300px;
 	max-width: 80vw
