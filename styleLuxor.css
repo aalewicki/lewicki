@@ -98,10 +98,13 @@ article {
 	}
 
 .hotels {
-	max-width: 80%;
+	max-width: 40vw;
 }
 .nile { 
-	max-width: 40%;
+	max-width: 40vw;
+}
+.market {
+	max-width: 40vw;
 }
 	
 	p.pull {
