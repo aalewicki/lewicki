@@ -63,7 +63,11 @@ body {
 	.surface {
 		background-color: #EBD9C3;
 	}
-	
+
+article {
+    display: flow-root;
+}
+
 	img {
 		display: block;
 		margin: auto;
