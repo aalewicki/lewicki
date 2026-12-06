@@ -3,6 +3,9 @@ body {
 }
 
 /* Nav bar */
+header {
+	margin: 15px;
+}
 
 .luxor-nav {
     position: fixed;
@@ -16,7 +19,6 @@ body {
 
 .nav-title {
 	color: white;
-    text-decoration: none;
     font-family: "Cormorant Garamond", Georgia, serif;
     font-size: 4rem;
 }
@@ -30,7 +32,7 @@ body {
     color: white;
     text-decoration: none;
     font-family: Baskervville, serif;
-    font-size: 1.1rem;
+    font-size: 1.5rem;
 }
 
 .nav-links a:hover {
