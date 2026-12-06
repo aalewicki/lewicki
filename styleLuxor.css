@@ -67,7 +67,8 @@ body {
 		color: #FAF4EB;
 		padding-left: 20px;
 	}
-	
+
+/* I had to search for a way to make the images float properly with the captions underneath. This was what I found. */
 article {
     display: flow-root;
 }
@@ -119,15 +120,23 @@ article {
 		font-weight: bold;
 	}
 
+.form{
+	justify-content: center;
+	width: 1300px;
+	max-width: 80vw
+	
+}
+
 	.form p {
 		padding: 15px 15px 15px 25px;
 		text-indent: 5%;
+		text-align: center;
 	}
 
 	.form h2 {
 		background-color: #C85A32;
 		color: #FAF4EB;
-		padding-left: 20px;
+		text-align: center;
 	}
 
 	.landmarks {
