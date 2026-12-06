@@ -11,14 +11,14 @@ body {
     z-index: 1000;
     padding: 15px 25px;
 	background-color: #6B7A5E; 
-    background-image: url("images/navBannerVisitLuxor.png");
+    background-image: url("images/starsinspace.jpg");
     background-size: cover;
     background-position: center;
 }
 
 .nav-links {
     display: flex;
-    align-items: right;
+    justify-items: right;
 	margin-right: 10 px;
     gap: 20px;
 }
