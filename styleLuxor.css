@@ -18,8 +18,8 @@ body {
 
 .nav-links {
     display: flex;
-	justify-content: space-between;
     align-items: right;
+	margin-right: 10 px;
     gap: 20px;
 }
 
@@ -45,7 +45,10 @@ body {
 		color: #FAF4EB;
 		text-align: center;
 	}
-	
+
+
+/* The body and text style start here */	
+
 	.pretty h2 {
 		background-color: #C85A32;
 		color: #FAF4EB;
