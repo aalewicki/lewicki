@@ -24,7 +24,7 @@ header {
 .nav-links {
     display: flex;
     justify-content: flex-end;
-	margin-right: 10 px;
+	padding-right: 50 px;
     gap: 20px;
 }
 
