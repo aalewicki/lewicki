@@ -3,6 +3,11 @@ body {
 }
 
 /* Nav bar */
+
+header {
+	box-sizing: border-box;
+}
+
 .luxor-nav {
     position: fixed;
     top: 0;
