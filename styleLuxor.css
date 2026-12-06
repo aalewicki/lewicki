@@ -118,7 +118,18 @@ article {
 	.pretty strong {
 		font-weight: bold;
 	}
-	
+
+	.form p {
+		padding: 15px 15px 15px 25px;
+		text-indent: 5%;
+	}
+
+	.form h2 {
+		background-color: #C85A32;
+		color: #FAF4EB;
+		padding-left: 20px;
+	}
+
 	.landmarks {
 		list-style-image: url('images/pyramid.png');
 		padding: 05%
