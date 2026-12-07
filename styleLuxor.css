@@ -86,7 +86,8 @@ article {
 
 	img {
 		display: block;
-		margin: auto;
+		margin: 0 2%;
+		width: 40%;
 		max-width: 100%;
 		height: auto;
 		border-radius: 15%;
