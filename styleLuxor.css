@@ -188,6 +188,7 @@ figure.float-left img {
 	.form p {
 		padding: 15px 15px 15px 25px;
 		text-indent: 5%;
+		line-height: 1.5;
 		text-align: center;
 	}
 
@@ -196,6 +197,63 @@ figure.float-left img {
 		color: #FAF4EB;
 		text-align: center;
 	}
+
+.form label {
+    display: block;
+    margin: 0.75rem 0 0.35rem;
+    font-weight: bold;
+}
+
+.form input:not([type="checkbox"]),
+.form select {
+    width: 100%;
+    padding: 0.65rem;
+    margin-bottom: 0.75rem;
+    box-sizing: border-box;
+    font: inherit;
+    background-color: #FAF4EB;
+    color: #3D2E27;
+    border: 1px solid #6B7A5E;
+}
+
+.form fieldset {
+    margin: 1.25rem 0;
+    padding: 1rem;
+    border: 2px solid #6B7A5E;
+}
+
+.form legend {
+    padding: 0 0.4rem;
+    font-weight: bold;
+    color: #3D2E27;
+}
+
+.form fieldset label {
+    font-weight: normal;
+    margin: 0.5rem 0;
+}
+
+.form input[type="checkbox"] {
+    width: auto;
+    margin-right: 0.5rem;
+    accent-color: #6B7A5E;
+}
+
+.form button {
+    display: block;
+    margin: 1.25rem auto;
+    padding: 0.75rem 1.25rem;
+    background-color: #C85A32;
+    color: #FAF4EB;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.form button:hover {
+    background-color: #9E401E;
+}
+
 
 /*List styling*/
 .list-heading {
