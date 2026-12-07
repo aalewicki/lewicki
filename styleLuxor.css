@@ -272,6 +272,7 @@ figure.float-left img {
 		padding: 05%;
 		clear: both;
 		margin-top: 0;
+		margin-left: 1 rem;
 	}
 	
 	hr {
