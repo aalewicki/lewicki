@@ -275,7 +275,7 @@ footer {
     }
 
     .article-grid article:first-child {
-        grid-column: 1 / -1;
+        grid-column: 1 / 2;
     }
 }
 
