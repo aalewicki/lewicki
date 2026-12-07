@@ -107,6 +107,15 @@ article {
 .market {
 	max-width: 40vw;
 }
+.oldKingdom {
+	max-width: 30vw
+}
+.middleKingdom {
+	max-width: 35vw
+}
+.newKingdom {
+	max-width: 20vw
+}
 	
 	p.pull {
 		text-align: center;
