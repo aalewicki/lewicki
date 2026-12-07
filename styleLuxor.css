@@ -86,13 +86,14 @@ article {
 
 	img {
 		display: block;
+		box-sizing: border-box;
 		margin: 0 2%;
 		width: 40%;
 		max-width: 100%;
 		height: auto;
 		border-radius: 15%;
 		padding: 10px;
-	}
+			}
 
 .float-right {
 	float: right;
