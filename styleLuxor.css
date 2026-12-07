@@ -210,9 +210,11 @@ figure.float-left img {
 }
 
 hr {
-		background-color: #6B7A5E;
-		height: 5px;
+	width: 90%;
+   	border: none;
+    border-top: 10px solid #6B7A5E;
 	}
+
 .map {
 	max-width: 90%;
 	margin: 1rem auto;
