@@ -98,22 +98,17 @@ article {
 		text-align: center;
 	}
 
-.hotels {
+.fortyPerc {
 	max-width: 40vw;
 }
-.nile { 
-	max-width: 40vw;
-}
-.market {
-	max-width: 40vw;
-}
-.oldKingdom {
+
+.thirtyPerc {
 	max-width: 30vw
 }
-.middleKingdom {
+.thirtyFivePerc {
 	max-width: 35vw
 }
-.newKingdom {
+.fifteenPerc {
 	max-width: 15vw
 }
 
