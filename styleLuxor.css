@@ -169,6 +169,7 @@ article {
 		font-weight: bold;
 	}
 
+/*FORM Styling*/
 .form{
 	display: flex;
 	flex-flow: column;
@@ -192,7 +193,8 @@ article {
 
 	.landmarks {
 		list-style-image: url('images/pyramid.png');
-		padding: 05%
+		padding: 05%;
+		clear: both;
 	}
 	
 	hr {
