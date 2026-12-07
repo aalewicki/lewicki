@@ -79,7 +79,7 @@ body {
     min-width: 0;
 }
 
-/* I had to search for a way to make the images float properly with the captions underneath. This was what I found. */
+/* I had to search for a way to make the images float properly with the captions underneath. Display:flow-root was what I found. */
 article {
     display: flow-root;
 }
@@ -336,7 +336,7 @@ footer {
 }
 
 /*MEDIA QUERIES*/
-/* Tablet layout */
+
 @media (min-width: 550px) and (max-width: 991px) 
 {
     .article-grid {
@@ -348,7 +348,6 @@ footer {
     }
 }
 
-/* Desktop layout */
 @media (min-width: 992px) 
 {
     .article-grid {
