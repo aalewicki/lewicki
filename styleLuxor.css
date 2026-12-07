@@ -254,6 +254,9 @@ figure.float-left img {
     background-color: #9E401E;
 }
 
+.map {
+	margin: auto;
+}
 
 /*List styling*/
 .list-heading {
