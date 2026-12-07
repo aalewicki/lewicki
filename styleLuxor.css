@@ -180,7 +180,8 @@ figure.float-left img {
 	flex-flow: column;
 	justify-content: center;
 	width: 80%;
-	max-width: 80vw
+	max-width: 90vw;
+	margin: auto;
 	
 }
 
@@ -281,7 +282,7 @@ footer {
     }
 
     .article-grid article:first-child {
-        grid-column: 1 / 2;
+        grid-column: 1 / -1;
     }
 }
 
