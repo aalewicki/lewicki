@@ -210,10 +210,15 @@ article {
 	}
 	
 
-	iframe {
-		display: block;
-		margin: 10px auto;
-	}
+	.video iframe {
+    display: block;
+    width: 90%;
+    max-width: 800px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    margin: 20px auto;
+    box-sizing: border-box;
+}
 
 /*FOOTER*/
 footer {
