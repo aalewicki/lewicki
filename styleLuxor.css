@@ -209,6 +209,10 @@ figure.float-left img {
     background-color: #9E401E;
 }
 
+hr {
+		background-color: #6B7A5E;
+		height: 5px;
+	}
 .map {
 	max-width: 90%;
 	margin: 1rem auto;
@@ -269,15 +273,9 @@ figure.float-left img {
 
 	.landmarks {
 		list-style-image: url('images/pyramid.png');
-		padding: 05%;
 		clear: both;
 		margin-top: 0;
-		margin-left: 1 rem;
-	}
-	
-	hr {
-		background-color: #6B7A5E;
-		height: 5px;
+		padding-left: 1 rem;
 	}
 	
 
