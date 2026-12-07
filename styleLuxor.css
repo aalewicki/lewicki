@@ -117,51 +117,6 @@ figure.float-left img {
 		text-align: center;
 	}
 
-/*Table Styling*/
-
-.history-table {
-    width: 90%;
-    margin: 30px auto;
-    border-collapse: collapse;
-    background-color: #EBD9C3;
-    color: #3D2E27;
-    font-family: inherit;
-    font-size: clamp(0.9rem, 1.4vw, 1.1rem);
-	/* I was working on edits for my departments website about school lottery (https://www.sbcusd.com/departments/educational-services-division/secondary-education/secondary-lottery-magnet) and had asked AI to provide code for specific aspects to get around my lack of access to the district style sheets. I went through all of the code that it provided and noticed this font size formatting. I had to ask it what it meant and function it served. I learned that it was responsive font-sizing, which was important since our parents might be viewing the website on various devices, but most likely mobile phones. So with some trial and error, I included it here.*/
-    box-shadow: 0 3px 8px rgba(38, 28, 24, 0.15);
-}
-
-.history-table caption {
-    padding: 12px;
-    background-color: #6B7A5E;
-    color: #FAF4EB;
-    font-size: clamp(1.1rem, 2vw, 1.5rem);
-    font-weight: bold;
-    letter-spacing: 0.04em;
-}
-
-.history-table th,
-.history-table td {
-    padding: 14px;
-    border: 2px solid #DFCBB4;
-    text-align: left;
-    vertical-align: top;
-}
-
-.history-table th {
-    background-color: #C85A32;
-    color: #FAF4EB;
-    font-weight: bold;
-}
-
-.history-table tr:nth-child(even) {
-    background-color: #FAF4EB;
-}
-
-.history-table tr:hover {
-    background-color: #DFCBB4;
-}
-
 	p.pull {
 		text-align: center;
 		width: 80%;
@@ -255,7 +210,54 @@ figure.float-left img {
 }
 
 .map {
-	margin: auto;
+	max-width: 90%;
+	height: auto;
+	margin: 1rem auto;
+}
+
+/*Table Styling*/
+
+.history-table {
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: #EBD9C3;
+    color: #3D2E27;
+    font-family: inherit;
+    font-size: clamp(0.9rem, 1.4vw, 1.1rem);
+	/* I was working on edits for my departments website about school lottery (https://www.sbcusd.com/departments/educational-services-division/secondary-education/secondary-lottery-magnet) and had asked AI to provide code for specific aspects to get around my lack of access to the district style sheets. I went through all of the code that it provided and noticed this font size formatting. I had to ask it what it meant and function it served. I learned that it was responsive font-sizing, which was important since our parents might be viewing the website on various devices, but most likely mobile phones. So with some trial and error, I included it here.*/
+    box-shadow: 0 3px 8px rgba(38, 28, 24, 0.15);
+}
+
+.history-table caption {
+    padding: 12px;
+    background-color: #6B7A5E;
+    color: #FAF4EB;
+    font-size: clamp(1.1rem, 2vw, 1.5rem);
+    font-weight: bold;
+    letter-spacing: 0.04em;
+}
+
+.history-table th,
+.history-table td {
+    padding: 14px;
+    border: 2px solid #DFCBB4;
+    text-align: left;
+    vertical-align: top;
+}
+
+.history-table th {
+    background-color: #C85A32;
+    color: #FAF4EB;
+    font-weight: bold;
+}
+
+.history-table tr:nth-child(even) {
+    background-color: #FAF4EB;
+}
+
+.history-table tr:hover {
+    background-color: #DFCBB4;
 }
 
 /*List styling*/
@@ -336,7 +338,7 @@ footer {
 
 /*MEDIA QUERIES*/
 /* Tablet layout */
-@media (min-width: 480px) and (max-width: 991px) 
+@media (min-width: 550px) and (max-width: 991px) 
 {
     .article-grid {
         grid-template-columns: repeat(2, 1fr);
