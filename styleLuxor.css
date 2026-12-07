@@ -110,17 +110,17 @@ article {
 	}
 
 .fortyPerc {
-	max-width: 40vw;
+	max-width: 40%;
 }
 
 .thirtyPerc {
-	max-width: 30vw
+	max-width: 30%;
 }
 .thirtyFivePerc {
-	max-width: 35vw
+	max-width: 35%;
 }
 .fifteenPerc {
-	max-width: 15vw
+	max-width: 15%;
 }
 
 /*Table Styling*/
