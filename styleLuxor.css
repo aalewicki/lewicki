@@ -191,6 +191,13 @@ article {
 		text-align: center;
 	}
 
+/*List styling*/
+.list-heading {
+    clear: both;
+    background-color: #EBD9C3;
+    color: #3D2E27;
+}
+
 	.landmarks {
 		list-style-image: url('images/pyramid.png');
 		padding: 05%;
