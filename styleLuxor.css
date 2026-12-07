@@ -202,6 +202,7 @@ article {
 		list-style-image: url('images/pyramid.png');
 		padding: 05%;
 		clear: both;
+		margin-top: 0;
 	}
 	
 	hr {
