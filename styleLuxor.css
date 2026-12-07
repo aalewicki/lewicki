@@ -87,7 +87,7 @@ article {
 	img {
 		display: block;
 		box-sizing: border-box;
-		margin: 0 2%;
+		margin: 0;
 		width: 40%;
 		max-width: 100%;
 		height: auto;
@@ -214,7 +214,7 @@ article {
 	.video iframe {
     display: block;
     width: 90%;
-    max-width: 800px;
+    max-width: 1600px;
     aspect-ratio: 16 / 9;
     height: auto;
     margin: 20px auto;
