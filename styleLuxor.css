@@ -275,7 +275,8 @@ footer {
 
 /*MEDIA QUERIES*/
 /* Tablet layout */
-@media (min-width: 768px) {
+@media (min-width: 768px) and (max-width: 991px) 
+{
     .article-grid {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -286,7 +287,8 @@ footer {
 }
 
 /* Desktop layout */
-@media (min-width: 992px) {
+@media (min-width: 992px) 
+{
     .article-grid {
         grid-template-columns: repeat(3, 1fr);
     }
